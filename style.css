@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #263859;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: #777;
+    margin: 10px 0 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 18px;
+    background: #4169e1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2748aa;
+}
+
+#message {
+    margin: 15px 0;
+    color: #d33;
+    min-height: 20px;
+}
+
+.weather-card {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    border-radius: 15px;
+    padding: 25px 15px;
+    margin-top: 10px;
+    color: #17324d;
+}
+
+.weather-icon {
+    font-size: 55px;
+    margin: 15px;
+}
+
+#temperature {
+    font-size: 45px;
+    margin: 10px;
+}
+
+#condition {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.detail {
+    flex: 1;
+    background: rgba(255,255,255,0.5);
+    padding: 15px 5px;
+    border-radius: 12px;
+}
+
+.detail span {
+    font-size: 25px;
+}
+
+.detail h3 {
+    margin: 8px 0;
+}
+
+.detail p {
+    font-size: 13px;
+}
+
+footer {
+    color: #777;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    button {
+        padding: 10px;
+    }
+}
