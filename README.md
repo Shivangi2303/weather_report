@@ -24,4 +24,4 @@ This project focuses on developing a Weather Website that provides users with in
 Weather Website Development
 
 ## Author
-Shivangi GuptaYour Name
+Shivangi Gupta
