@@ -1,23 +1,27 @@
+# Weather Website Development 🌦️
 
-# Project Name
-
-## About
-This is my first project created using HTML, CSS and JavaScript.
+## About the Project
+This project focuses on developing a Weather Website that provides users with information about current weather conditions of different locations.
 
 ## Features
-- Simple and user-friendly interface
-- Responsive design
-- Easy navigation
+- Displays current weather information.
+- Shows temperature and weather conditions.
+- Provides location-based weather updates.
+- Simple and user-friendly interface.
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
+- Weather API
 
-## Installation
-1. Download or clone the repository.
+## How to Run
+1. Clone or download the repository.
 2. Open the project folder.
-3. Run index.html in your browser.
+3. Open `index.html` in your web browser.
+
+## Project Name
+Weather Website Development
 
 ## Author
-Your Name
+Shivangi GuptaYour Name
